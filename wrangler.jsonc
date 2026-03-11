@@ -1,0 +1,23 @@
+{
+  "name": "qqnotifier",
+  "main": "src/index.js",
+  "compatibility_date": "2026-03-11",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "BOT_PROFILES": {
+      "你自己设定的Token": {
+        "app_id": "机器人ID",
+        "secret": "机器人密钥",
+        "open_id": "你的OpenID"
+      }
+    }
+  }
+  // ,"routes": [
+  //   {
+  //     "pattern": "sub.your.domain",
+  //     "zone_name": "your.domain",
+  //     "custom_domain": true
+  //   }
+  // ]
+}

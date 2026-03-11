@@ -1,0 +1,23 @@
+{
+    "name": "qqnotifier",
+    "version": "0.9.0",
+    "description": "兼容 Telegram 接口协议的 Serverless QQBot API 转换网关",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "dev": "wrangler dev",
+        "deploy": "wrangler deploy",
+        "login": "wrangler login"
+    },
+    "keywords": [
+        "cloudflare-workers",
+        "serverless",
+        "bot-api",
+        "notifier"
+    ],
+    "author": "lain39",
+    "license": "MIT",
+    "devDependencies": {
+        "wrangler": "^4.52.1"
+    }
+}
